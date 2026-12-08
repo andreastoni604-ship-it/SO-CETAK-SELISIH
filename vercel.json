@@ -1,4 +1,7 @@
 {
-  "rewrites": [{ "source": "/api/(.*)", "destination": "/api" }],
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api" },
+    { "source": "/SO-CETAK-SELISIH/:path*", "destination": "/:path*" }
+  ],
   "functions": { "api/index.ts": { "maxDuration": 60 } }
 }
